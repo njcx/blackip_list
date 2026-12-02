@@ -9,15 +9,15 @@
 # Maintainer      : IP2Location.com
 # Maintainer URL  : http://lite.ip2location.com/database-ip-country
 # List source URL : https://download.ip2location.com/lite/IP2LOCATION-LITE-DB1.CSV.ZIP
-# Source File Date: Mon Nov 30 20:56:05 UTC 2026
+# Source File Date: Tue Dec  1 22:32:03 UTC 2026
 #
 # Category        : geolocation
-# Version         : 66
+# Version         : 67
 #
-# This File Date  : Mon Nov 30 20:56:57 UTC 2026
+# This File Date  : Tue Dec  1 22:32:39 UTC 2026
 # Update Frequency: 1 day 
 # Aggregation     : none
-# Entries         : 273 subnets, 784896 unique IPs
+# Entries         : 270 subnets, 784128 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -90,7 +90,9 @@
 81.21.80.0/20
 81.30.97.0/24
 82.38.61.0/24
+82.38.130.0/24
 82.38.170.0/24
+82.38.199.0/24
 82.38.219.0/24
 82.194.0.0/19
 83.141.114.0/24
@@ -169,7 +171,6 @@
 149.170.148.0/24
 149.255.144.0/20
 150.228.42.0/23
-151.243.238.0/24
 153.56.144.0/23
 154.61.82.0/24
 154.91.2.0/24
@@ -200,7 +201,6 @@
 177.203.54.0/24
 178.76.0.0/18
 178.93.69.0/24
-178.95.121.0/24
 178.171.46.0/23
 178.237.64.0/20
 179.66.177.0/24
@@ -268,7 +268,6 @@
 187.5.230.0/24
 187.13.104.0/24
 187.15.7.0/24
-187.78.204.0/24
 188.64.8.0/21
 188.65.162.0/24
 188.72.128.0/18
@@ -304,9 +303,7 @@
 208.122.23.0/24
 208.210.122.0/24
 208.220.224.0/21
-209.182.103.0/24
 209.198.134.0/23
-209.206.29.0/24
 212.16.79.0/24
 212.47.128.0/19
 212.102.123.0/24
