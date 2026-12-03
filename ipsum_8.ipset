@@ -12,15 +12,15 @@
 # Maintainer      : stamparm
 # Maintainer URL  : https://github.com/stamparm/ipsum
 # List source URL : https://raw.githubusercontent.com/stamparm/ipsum/master/levels/8.txt
-# Source File Date: Tue Dec  1 12:22:37 UTC 2026
+# Source File Date: Wed Dec  2 15:25:06 UTC 2026
 #
 # Category        : attacks
-# Version         : 233
+# Version         : 234
 #
-# This File Date  : Tue Dec  1 12:22:37 UTC 2026
+# This File Date  : Wed Dec  2 15:25:06 UTC 2026
 # Update Frequency: 1 day 
 # Aggregation     : none
-# Entries         : 19 unique IPs
+# Entries         : 32 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -33,20 +33,33 @@
 #
 2.57.121.25
 2.57.121.112
-2.57.122.164
-2.57.122.166
-18.218.118.203
-35.210.104.233
-66.132.195.94
-66.132.224.237
+2.57.122.165
+35.206.151.143
+35.210.24.61
+35.210.220.9
+62.60.130.148
+64.62.197.107
+66.132.195.114
+66.132.195.126
+66.132.224.228
+80.94.95.115
+80.94.95.116
+88.96.39.28
+93.123.109.116
 93.123.109.181
+102.88.137.213
 102.220.45.186
-118.194.228.101
+102.220.161.85
 119.204.122.94
+138.226.239.233
+138.226.239.234
+167.94.146.58
 167.94.146.59
+167.94.146.62
+193.47.62.69
+193.47.62.147
+193.47.62.148
 193.47.62.149
 193.47.62.152
 193.47.62.153
 195.178.110.78
-203.252.10.4
-220.80.223.144
