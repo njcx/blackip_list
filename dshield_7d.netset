@@ -9,15 +9,15 @@
 # Maintainer      : DShield.org
 # Maintainer URL  : https://dshield.org/
 # List source URL : https://feeds.dshield.org/block.txt
-# Source File Date: Thu Dec  3 02:14:40 UTC 2026
+# Source File Date: Thu Dec  3 18:14:50 UTC 2026
 #
 # Category        : attacks
-# Version         : 5502
+# Version         : 5503
 #
-# This File Date  : Thu Dec  3 02:56:06 UTC 2026
+# This File Date  : Thu Dec  3 18:20:07 UTC 2026
 # Update Frequency: 10 mins 
 # Aggregation     : 7 days 
-# Entries         : 51 subnets, 13824 unique IPs
+# Entries         : 50 subnets, 13568 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -79,4 +79,3 @@
 205.210.31.0/24
 216.25.90.0/24
 216.180.246.0/24
-217.60.242.0/24
