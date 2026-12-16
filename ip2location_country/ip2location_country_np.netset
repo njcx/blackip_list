@@ -9,15 +9,15 @@
 # Maintainer      : IP2Location.com
 # Maintainer URL  : http://lite.ip2location.com/database-ip-country
 # List source URL : https://download.ip2location.com/lite/IP2LOCATION-LITE-DB1.CSV.ZIP
-# Source File Date: Tue Dec  1 22:32:03 UTC 2026
+# Source File Date: Tue Dec 15 16:56:05 UTC 2026
 #
 # Category        : geolocation
-# Version         : 70
+# Version         : 71
 #
-# This File Date  : Tue Dec  1 22:33:11 UTC 2026
+# This File Date  : Tue Dec 15 16:57:48 UTC 2026
 # Update Frequency: 1 day 
 # Aggregation     : none
-# Entries         : 315 subnets, 603392 unique IPs
+# Entries         : 320 subnets, 605184 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -38,6 +38,7 @@
 38.54.70.0/23
 38.253.67.0/24
 38.255.136.0/24
+43.109.184.0/24
 43.152.13.0/24
 43.174.125.0/24
 43.225.130.0/23
@@ -52,6 +53,7 @@
 45.64.114.0/23
 45.64.160.0/22
 45.83.125.0/24
+45.112.183.0/24
 45.115.216.0/22
 45.116.20.0/22
 45.117.152.0/23
@@ -231,6 +233,7 @@
 103.254.180.0/22
 103.254.184.0/22
 103.255.126.0/24
+108.171.110.0/24
 110.34.0.0/19
 110.44.112.0/20
 111.119.32.0/19
@@ -252,6 +255,8 @@
 139.5.68.0/22
 139.5.72.0/22
 141.229.18.0/23
+141.229.128.0/23
+141.229.164.0/23
 144.79.238.0/23
 146.70.252.0/24
 147.90.163.0/24

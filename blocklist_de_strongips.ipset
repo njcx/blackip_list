@@ -9,12 +9,12 @@
 # Maintainer      : Blocklist.de
 # Maintainer URL  : https://www.blocklist.de/
 # List source URL : http://lists.blocklist.de/lists/strongips.txt
-# Source File Date: Tue Dec 15 07:30:09 UTC 2026
+# Source File Date: Wed Dec 16 04:06:08 UTC 2026
 #
 # Category        : attacks
-# Version         : 57937
+# Version         : 57941
 #
-# This File Date  : Tue Dec 15 07:36:36 UTC 2026
+# This File Date  : Wed Dec 16 04:16:32 UTC 2026
 # Update Frequency: 15 mins 
 # Aggregation     : none
 # Entries         : 266 unique IPs
@@ -122,6 +122,7 @@
 92.118.39.63
 92.118.39.71
 92.118.39.72
+92.118.39.76
 92.118.39.77
 94.254.0.234
 95.58.255.251
@@ -150,6 +151,7 @@
 106.241.54.211
 107.0.200.227
 107.180.88.176
+111.171.125.94
 111.171.127.190
 111.238.174.6
 112.194.142.167
@@ -183,14 +185,12 @@
 136.232.11.10
 141.98.11.11
 144.217.13.134
-147.50.227.79
 154.70.102.114
 165.154.36.71
 168.167.228.123
 172.174.5.146
 172.174.72.225
 175.126.176.21
-175.199.67.164
 176.53.159.197
 176.53.159.198
 178.216.165.187
