@@ -8,15 +8,15 @@
 # Maintainer      : IPDeny.com
 # Maintainer URL  : http://www.ipdeny.com/
 # List source URL : http://www.ipdeny.com/ipblocks/data/countries/all-zones.tar.gz
-# Source File Date: Fri Sep 18 10:10:35 UTC 2026
+# Source File Date: Fri Dec 25 05:14:05 UTC 2026
 #
 # Category        : geolocation
-# Version         : 50
+# Version         : 51
 #
-# This File Date  : Fri Sep 18 13:04:14 UTC 2026
+# This File Date  : Fri Dec 25 13:52:22 UTC 2026
 # Update Frequency: 1 day 
 # Aggregation     : none
-# Entries         : 306 subnets, 1306688 unique IPs
+# Entries         : 307 subnets, 1306944 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -132,7 +132,6 @@
 91.208.144.0/24
 91.209.131.0/24
 91.210.120.0/22
-91.211.86.0/24
 91.212.213.0/24
 91.212.225.0/24
 91.214.78.0/23
@@ -186,6 +185,8 @@
 146.19.203.0/24
 146.255.224.0/19
 149.3.0.0/17
+149.245.236.0/24
+149.245.249.0/24
 162.222.88.0/23
 162.222.90.0/24
 167.160.4.0/24
