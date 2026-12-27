@@ -9,15 +9,15 @@
 # Maintainer      : TorProject.org
 # Maintainer URL  : https://www.torproject.org/
 # List source URL : https://check.torproject.org/exit-addresses
-# Source File Date: Sat Dec 26 05:51:00 UTC 2026
+# Source File Date: Sun Dec 27 05:51:00 UTC 2026
 #
 # Category        : anonymizers
-# Version         : 25785
+# Version         : 25790
 #
-# This File Date  : Sat Dec 26 06:36:48 UTC 2026
+# This File Date  : Sun Dec 27 06:21:51 UTC 2026
 # Update Frequency: 5 mins 
 # Aggregation     : 30 days 
-# Entries         : 1552 unique IPs
+# Entries         : 1558 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -194,7 +194,6 @@
 51.15.16.14
 51.15.18.73
 51.15.59.15
-51.38.37.21
 51.81.222.62
 51.91.18.151
 51.158.151.177
@@ -338,6 +337,8 @@
 94.249.178.227
 94.249.187.163
 95.128.43.164
+95.133.156.11
+95.133.156.12
 95.135.208.24
 95.143.193.125
 95.211.130.240
@@ -530,6 +531,8 @@
 150.40.102.57
 150.40.117.153
 150.40.125.13
+150.40.125.23
+150.40.125.24/31
 150.40.125.105
 150.40.125.112/31
 150.40.126.101
@@ -829,6 +832,9 @@
 193.105.134.254
 193.149.187.94
 193.200.221.62
+193.200.221.94
+193.200.221.96
+193.200.221.98
 193.200.229.243
 193.218.118.85
 193.218.118.89
@@ -894,7 +900,7 @@
 198.167.206.212/31
 198.167.206.217
 198.167.206.218
-198.167.206.234/31
+198.167.206.235
 198.167.206.236
 198.167.206.238
 198.167.206.247
